@@ -1,0 +1,43 @@
+﻿---------- Object name: MCS_正面精  ---------------
+Template Type: mill_planar  
+Template Subtype: MCS_LOCAL  
+Coordinate System of Data - Work
+Part Material Name :  CARBON STEEL
+ 
+Material Description : FREE MACHINING CARBON STEELS,WROUGHT - Low Carbon Resulfurized
+ 
+ 
+---------- 机床坐标系 ----------
+关联对象                 是
+MCS 原点： (mm)
+                     XC =    -2775.462170452          X =    -2775.462170452      
+                     YC =     3602.092011182          Y =     3602.092011182      
+                     ZC =    -2835.055681097          Z =    -2835.055681097      
+MCS 矩阵：
+ 
+X 轴矢量
+                     XC =    0.124765064          X =    0.124765064      
+                     YC =   -0.905122519          Y =   -0.905122519      
+                     ZC =   -0.406431919          Z =   -0.406431919      
+ 
+Y 轴矢量
+                     XC =    0.570767802          X =    0.570767802      
+                     YC =   -0.269592018          Y =   -0.269592018      
+                     ZC =    0.775592844          Z =    0.775592844      
+ 
+Z 轴矢量
+                     XC =   -0.811577350          X =   -0.811577350      
+                     YC =   -0.328745144          Y =   -0.328745144      
+                     ZC =    0.482979125          Z =    0.482979125      
+
+信息列表创建者	YX
+日期	02-Apr-2026 15:31:18
+当前工作部件	F:\旭龙_Jzd.prt
+节点名	DESKTOP-IRL9EIP
+
+
+夹具状态                 关
+夹具偏置                 1
+ 
+------------------------------------------------------------
+ 
